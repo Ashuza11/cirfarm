@@ -177,9 +177,16 @@
         <!-- Hero Text -->
         <div class="text-center lg:text-left">
           <!-- Location Badge -->
-          <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-sm border border-white/15 rounded-full text-white/90 text-sm mb-8 animate-fade-in">
-            <svg class="w-4 h-4 text-cirorange-300" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-            Bukavu, Sud-Kivu &middot; R&eacute;publique D&eacute;mocratique du Congo
+          <div class="flex sm:inline-flex items-center justify-center gap-3 px-5 py-2.5 bg-white/10 backdrop-blur-md border border-white/15 rounded-full text-white/95 mb-8 animate-fade-in mx-auto max-w-[95vw] sm:max-w-none">
+            <svg class="w-5 h-5 flex-shrink-0 text-cirorange-300" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+            </svg>
+            
+            <div class="text-xs sm:text-sm font-medium tracking-wide">
+              Bukavu, Sud-Kivu &middot; 
+              <span class="sm:hidden uppercase">DRC</span>
+              <span class="hidden sm:inline">R&eacute;publique D&eacute;mocratique du Congo</span>
+            </div>
           </div>
 
           <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6 animate-slide-up">
@@ -205,35 +212,15 @@
         </div>
 
         <!-- Hero Visual: Farm-to-Table Split Image -->
-        <div class="relative animate-fade-in" style="animation-delay: 0.3s">
+          <div class="relative animate-fade-in" style="animation-delay: 0.3s">
           <div class="hero-split-img relative rounded-3xl overflow-hidden shadow-2xl border border-white/10">
-            <!-- Image with mobile-friendly aspect ratio -->
-            <img src="img/image_c3c4c2.png" alt="Kukulezi: Du fermier au march&eacute; — Kukulezi-FM &amp; Kukulezi-MP" class="w-full h-auto hidden sm:block" />
-            <!-- Mobile: taller crop for readability -->
-            <img src="img/image_c3c4c2.png" alt="Kukulezi: Du fermier au march&eacute;" class="w-full h-72 object-cover object-center sm:hidden" />
-
-            <!-- FM / MP Overlay Labels (always readable) -->
-            <div class="absolute inset-0 flex pointer-events-none" aria-hidden="true">
-              <!-- Left: FM label -->
-              <div class="flex-1 flex items-end justify-center pb-4 sm:pb-5">
-                <div class="bg-cirgreen-600/80 backdrop-blur-sm px-3 py-1.5 sm:px-4 sm:py-2 rounded-full border border-white/20">
-                  <span class="text-white text-xs sm:text-sm font-bold tracking-wide">Kukulezi-FM</span>
-                </div>
-              </div>
-              <!-- Right: MP label -->
-              <div class="flex-1 flex items-end justify-center pb-4 sm:pb-5">
-                <div class="bg-cirorange-500/80 backdrop-blur-sm px-3 py-1.5 sm:px-4 sm:py-2 rounded-full border border-white/20">
-                  <span class="text-white text-xs sm:text-sm font-bold tracking-wide">Kukulezi-MP</span>
-                </div>
-              </div>
-            </div>
+            <img src="img/image_c3c4c2.png" alt="Kukulezi: Du fermier au march&eacute; — Kukulezi-FM &amp; Kukulezi-MP" class="w-full h-auto" />
           </div>
-
           <!-- Kente accent line below image -->
           <div class="kente-border-thin rounded-full mt-4 mx-8"></div>
 
           <!-- Floating Badge -->
-          <div class="absolute -bottom-4 -left-4 sm:-bottom-6 sm:-left-6 bg-white rounded-2xl shadow-xl px-4 py-2.5 sm:px-5 sm:py-3 flex items-center gap-3 border border-gray-100">
+          <div class="absolute -bottom-4 -left-4 sm:-bottom-6 sm:-left-6 bg-white rounded-2xl shadow-xl px-5 py-3 flex items-center gap-3 border border-gray-100">
             <div class="glow-dot flex-shrink-0"></div>
             <div>
               <p class="text-xs text-gray-500">Cha&icirc;ne int&eacute;gr&eacute;e</p>
