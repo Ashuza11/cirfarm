@@ -85,9 +85,9 @@ body {
 /* --- Circuit Board Pattern (for Kukulezi AI Section) --- */
 .circuit-pattern {
   background-image:
-    radial-gradient(circle, rgba(74, 124, 35, 0.15) 1px, transparent 1px),
-    linear-gradient(rgba(74, 124, 35, 0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(74, 124, 35, 0.06) 1px, transparent 1px);
+    radial-gradient(circle, rgba(61, 107, 53, 0.15) 1px, transparent 1px),
+    linear-gradient(rgba(61, 107, 53, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(61, 107, 53, 0.06) 1px, transparent 1px);
   background-size: 20px 20px, 40px 40px, 40px 40px;
   background-position: 0 0, -1px -1px, -1px -1px;
 }
@@ -97,18 +97,18 @@ body {
   inset: 0;
   background-image:
     linear-gradient(0deg, transparent 24%,
-      rgba(74, 124, 35, 0.04) 25%,
-      rgba(74, 124, 35, 0.04) 26%,
+      rgba(61, 107, 53, 0.04) 25%,
+      rgba(61, 107, 53, 0.04) 26%,
       transparent 27%, transparent 74%,
-      rgba(74, 124, 35, 0.04) 75%,
-      rgba(74, 124, 35, 0.04) 76%,
+      rgba(61, 107, 53, 0.04) 75%,
+      rgba(61, 107, 53, 0.04) 76%,
       transparent 77%, transparent),
     linear-gradient(90deg, transparent 24%,
-      rgba(74, 124, 35, 0.04) 25%,
-      rgba(74, 124, 35, 0.04) 26%,
+      rgba(61, 107, 53, 0.04) 25%,
+      rgba(61, 107, 53, 0.04) 26%,
       transparent 27%, transparent 74%,
-      rgba(74, 124, 35, 0.04) 75%,
-      rgba(74, 124, 35, 0.04) 76%,
+      rgba(61, 107, 53, 0.04) 75%,
+      rgba(61, 107, 53, 0.04) 76%,
       transparent 77%, transparent);
   background-size: 60px 60px;
   pointer-events: none;
@@ -201,7 +201,7 @@ body {
 }
 
 .navbar.scrolled .nav-logo-text {
-  color: #2D5016;
+  color: #2B5528;
 }
 
 /* --- Mobile Menu --- */
@@ -243,7 +243,7 @@ body {
   right: -1.5rem;
   width: 3rem;
   height: 2px;
-  background: linear-gradient(90deg, #4A7C23, #E87B35);
+  background: linear-gradient(90deg, #3D6B35, #D4882A);
 }
 
 @media (max-width: 767px) {
@@ -257,17 +257,17 @@ body {
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background: #4A7C23;
-  box-shadow: 0 0 10px #4A7C23, 0 0 20px rgba(74, 124, 35, 0.4);
+  background: #3D6B35;
+  box-shadow: 0 0 10px #3D6B35, 0 0 20px rgba(61, 107, 53, 0.4);
   animation: pulse-glow 2s ease-in-out infinite;
 }
 
 @keyframes pulse-glow {
   0%, 100% {
-    box-shadow: 0 0 10px #4A7C23, 0 0 20px rgba(74, 124, 35, 0.4);
+    box-shadow: 0 0 10px #3D6B35, 0 0 20px rgba(61, 107, 53, 0.4);
   }
   50% {
-    box-shadow: 0 0 20px #4A7C23, 0 0 40px rgba(74, 124, 35, 0.6);
+    box-shadow: 0 0 20px #3D6B35, 0 0 40px rgba(61, 107, 53, 0.6);
   }
 }
 
@@ -281,12 +281,12 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #4A7C23, #2D5016);
+  background: linear-gradient(180deg, #3D6B35, #2B5528);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(180deg, #6B9B37, #4A7C23);
+  background: linear-gradient(180deg, #5A9A3B, #3D6B35);
 }
 
 /* --- Stat Bar Animation --- */
@@ -356,9 +356,42 @@ body {
   background: linear-gradient(
     to bottom,
     transparent 0%,
-    transparent 60%,
-    rgba(0, 0, 0, 0.3) 100%
+    transparent 40%,
+    rgba(0, 0, 0, 0.45) 100%
   );
   border-radius: inherit;
   pointer-events: none;
+}
+
+/* --- Product Section: Floating Collage Background --- */
+.product-collage-bg {
+  position: absolute;
+  top: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 600px;
+  max-width: 90vw;
+  height: auto;
+  opacity: 0.04;
+  pointer-events: none;
+  z-index: 0;
+  filter: grayscale(100%);
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, black 0%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, black 0%, transparent 70%);
+}
+
+@media (min-width: 768px) {
+  .product-collage-bg {
+    width: 800px;
+    top: -80px;
+    opacity: 0.05;
+  }
+}
+
+@media (min-width: 1024px) {
+  .product-collage-bg {
+    width: 1000px;
+    top: -100px;
+    opacity: 0.06;
+  }
 }
